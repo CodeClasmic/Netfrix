@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228640198144",
+    "project_id": "netflix-aa3e0",
+    "storage_bucket": "netflix-aa3e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228640198144:android:bab24efc2da8d7e5c052e5",
+        "android_client_info": {
+          "package_name": "com.infiunitech.netfrix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_jqGt5rJA-KYnszeIaLonJd3YxeLkck0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
